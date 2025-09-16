@@ -1,0 +1,12 @@
+@media (min-width: 768px) {
+  .container {
+    background: url(/phone@3x.png) center no-repeat;
+    background-size: auto 500px;
+  }
+}
+@media (max-width: 768px) {
+  .container {
+    background: url(/phone.png) center no-repeat;
+    background-size: auto 300px;
+  }
+}
